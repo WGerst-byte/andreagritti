@@ -1,0 +1,70 @@
+{
+  "id": "./",
+  "name": "Andrea Gritti – Doge von Venedig",
+  "short_name": "Andrea Gritti",
+  "description": "Quellenkritische Biografie über Andrea Gritti (1455–1538): Kaufmann in Konstantinopel, Verteidiger Paduas und Doge von Venedig. Mit filterbarer Zeitleiste und Quellenapparat – auch offline lesbar.",
+  "lang": "de",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "theme_color": "#7A1C1C",
+  "background_color": "#F3EBDD",
+  "categories": ["books", "education", "reference"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Zeitleiste öffnen",
+      "short_name": "Zeitleiste",
+      "description": "19 Ereignisse von 1453 bis 1538 durchsuchen und filtern.",
+      "url": "./#chronologie",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Quellen ansehen",
+      "short_name": "Quellen",
+      "description": "Die 75 Nachweise durchsuchen und nach Art filtern.",
+      "url": "./#quellen",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

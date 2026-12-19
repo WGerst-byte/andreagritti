@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">Andrea Gritti – Doge von Venedig</title>
+  <desc id="icon-desc">Goldener Dogenhut und die Initialen AG auf venezianisch-rotem Grund.</desc>
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#922A27"/>
+      <stop offset="0.48" stop-color="#7A1C1C"/>
+      <stop offset="1" stop-color="#4D0F12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4DFAC"/>
+      <stop offset="0.46" stop-color="#D4AF6A"/>
+      <stop offset="1" stop-color="#A27A3C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.4" r="0.62">
+      <stop offset="0" stop-color="#C5A059" stop-opacity="0.24"/>
+      <stop offset="0.62" stop-color="#C5A059" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#C5A059" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lattice" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M32 0 64 32 32 64 0 32Z" fill="none" stroke="#F0D79F" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#red)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <rect width="512" height="512" rx="112" fill="url(#lattice)" opacity="0.12"/>
+  <rect x="25" y="25" width="462" height="462" rx="94" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.9"/>
+  <rect x="39" y="39" width="434" height="434" rx="81" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.42"/>
+
+  <g aria-hidden="true">
+    <path d="M256 66 446 256 256 446 66 256Z" fill="none" stroke="#E7CB8E" stroke-width="1.4" opacity="0.22"/>
+    <path d="M256 78v22M256 412v22M78 256h22M412 256h22" stroke="#E7CB8E" stroke-width="2" opacity="0.38" stroke-linecap="round"/>
+
+    <!-- Corno ducale -->
+    <path d="M256 101c-6 46-26 68-48 83-20 13-31 35-36 67h168c-5-32-16-54-36-67-22-15-42-37-48-83Z" fill="url(#gold)" stroke="#5A1315" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M210 183c15 19 30 28 46 29 16-1 31-10 46-29" fill="none" stroke="#7A1C1C" stroke-opacity="0.38" stroke-width="6" stroke-linecap="round"/>
+    <rect x="157" y="238" width="198" height="72" rx="21" fill="url(#gold)" stroke="#5A1315" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="166" y="247" width="180" height="54" rx="14" fill="none" stroke="#FFF0C9" stroke-opacity="0.58" stroke-width="2"/>
+    <circle cx="256" cy="274" r="16" fill="#7A1C1C" stroke="#F8E6B9" stroke-width="3"/>
+    <circle cx="256" cy="274" r="5" fill="#E2C075"/>
+    <circle cx="211" cy="274" r="5.5" fill="#7A1C1C"/>
+    <circle cx="301" cy="274" r="5.5" fill="#7A1C1C"/>
+    <path d="M157 320h198" stroke="url(#gold)" stroke-width="2" opacity="0.75"/>
+
+    <!-- Monogramm A · G -->
+    <g fill="none" stroke="url(#gold)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M184 407 220 334l36 73"/>
+      <path d="M198 382h44"/>
+      <path d="M332 349a36 36 0 1 0 6 21"/>
+      <path d="M338 370h-34"/>
+    </g>
+
+    <path d="M207 438h34M271 438h34" stroke="#E7CB8E" stroke-width="1.6" opacity="0.55" stroke-linecap="round"/>
+    <path d="M256 431l6 7-6 7-6-7Z" fill="#E7CB8E" opacity="0.82"/>
+  </g>
+</svg>
